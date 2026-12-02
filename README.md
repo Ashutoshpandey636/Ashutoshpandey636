@@ -88,16 +88,15 @@ Kirandevi Saraf Institute
 
 ---
 
-## GitHub Activity
+---
 
-<p align="center">
-  <a href="https://github.com/Ashutoshpandey636">
-    <img src="https://github-readme-stats.vercel.app/api?username=Ashutoshpandey636&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  </a>
-  <a href="https://github.com/Ashutoshpandey636">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutoshpandey636&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-  </a>
-</p>
+## What I'm Building Toward
+
+I’m sharpening my skills in data analytics and business intelligence by working with real datasets, asking better questions, and turning findings into clear, useful insights.
+
+## Connect
+
+[LinkedIn](www.linkedin.com/in/ashutoshpandey-dev) | [GitHub](https://github.com/Ashutoshpandey636)
 
 ---
 
