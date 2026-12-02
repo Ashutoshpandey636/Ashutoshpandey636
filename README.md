@@ -90,13 +90,14 @@ Kirandevi Saraf Institute
 
 ## GitHub Activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashutoshpandey636&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutoshpandey636&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/Ashutoshpandey636">
+    <img src="https://github-readme-stats.vercel.app/api?username=Ashutoshpandey636&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/Ashutoshpandey636">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutoshpandey636&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  </a>
+</p>
 
 ---
 
