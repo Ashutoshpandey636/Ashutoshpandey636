@@ -44,6 +44,19 @@ I'm an MCA student interested in data analytics, business intelligence, and AI-p
 
 ---
 
+## Certificates & Courses
+
+- Python for Beginners — Simplilearn
+- Python Libraries for Data Science — Simplilearn
+- SQL for Data Analysis — Simplilearn
+- Learn Power BI Data Modeling with DAX — Simplilearn
+- Introduction to Tableau — Simplilearn
+- Tableau for Data Visualization — Infosys Springboard
+- Microsoft Excel for Data Analyst — Infosys Springboard
+- DataCom — Software Development Job Simulation
+
+---
+
 ## Featured Project
 
 ### NoteMind AI
