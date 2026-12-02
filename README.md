@@ -1,3 +1,6 @@
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/bcd4dad3-75ca-4b95-86da-082e571ce447" />
+
+
 <div align="left">
 
 # Ashutosh D. Pandey
