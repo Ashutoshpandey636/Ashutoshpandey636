@@ -77,6 +77,19 @@ Implemented JWT-based authentication to provide secure, personalized access to e
 - **Document Management:** PDF uploads, search, and subject-wise organization
 - **Security:** JWT authentication and user-specific data access
 
+### Silent Sign
+**December 2026 – January 2026**  
+**Role:** ML Integration & Data Processing  
+**Tools:** MongoDB · React.js · Express.js · Node.js · AI/ML
+
+An AI-powered communication platform designed to help people with hearing and speech difficulties communicate more easily. It uses real-time gesture recognition and speech processing to convert sign language into text, speech into text, and text into speech.
+
+**Responsibilities**
+- **Full-Stack Development:** Frontend, backend, and database integration
+- **AI Integration:** Gesture recognition and real-time sign detection
+- **Communication Features:** Sign-to-text, speech-to-text, and text-to-speech
+- **API & Security:** REST APIs, authentication, and user data management
+
 ---
 
 ## Education
